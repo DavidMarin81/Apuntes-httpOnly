@@ -1,0 +1,17 @@
+# Carpetas de Visual Studio
+.vs/
+bin/
+obj/
+
+# Archivos de sistema
+*.user
+*.suo
+*.tmp
+*.log
+
+# Node.js (si usas npm)
+node_modules/
+
+# Archivos generados
+*.exe
+*.dll

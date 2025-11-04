@@ -1,0 +1,6 @@
+@httponly_HostAddress = http://localhost:5223
+
+GET {{httponly_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
